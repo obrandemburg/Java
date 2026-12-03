@@ -1,0 +1,23 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Compilados e builds
+out/
+target/
+build/
+bin/
+*.class
+
+# VS Code
+.vscode/
+
+# Logs e segredos
+*.log
+.env
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
